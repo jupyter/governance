@@ -53,6 +53,8 @@ project:
           children:
             - file: charters/CommunityBuildingCharter.md
               title: Community Building
+            - file: charters/SecurityCharter.md
+              title: Security
             - file: charters/MediaStrategyCharter.md
               title: Media Strategy
             - file: charters/DocumentationCharter.md
