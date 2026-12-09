@@ -1,91 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="http://localhost:3000/sitemap_style.xsl" ?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://localhost:3000</loc>
+    <loc>http://pre.render</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/people</loc>
+    <loc>http://pre.render/people</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/list-of-subprojects</loc>
+    <loc>http://pre.render/list-of-subprojects</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/list-of-standing-committees-and-working-groups</loc>
+    <loc>http://pre.render/list-of-standing-committees-and-working-groups</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/overview</loc>
+    <loc>http://pre.render/overview</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/decision-making</loc>
+    <loc>http://pre.render/decision-making</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/executive-council</loc>
+    <loc>http://pre.render/executive-council</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/software-steering-council</loc>
+    <loc>http://pre.render/software-steering-council</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/jupyter-foundation</loc>
+    <loc>http://pre.render/jupyter-foundation</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/software-subprojects</loc>
+    <loc>http://pre.render/software-subprojects</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/newsubprojects</loc>
+    <loc>http://pre.render/newsubprojects</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/standing-committees-and-working-groups</loc>
+    <loc>http://pre.render/standing-committees-and-working-groups</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/communitybuildingworkinggroup</loc>
+    <loc>http://pre.render/charters/communitybuildingcharter</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/charters/mediastrategycharter</loc>
+    <loc>http://pre.render/charters/mediastrategycharter</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/charters/documentationcharter</loc>
+    <loc>http://pre.render/charters/documentationcharter</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/charters/deicharter</loc>
+    <loc>http://pre.render/distinguished-contributors</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/distinguished-contributors</loc>
+    <loc>http://pre.render/conduct/code-of-conduct</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/conduct/code-of-conduct</loc>
+    <loc>http://pre.render/conduct/enforcement</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/conduct/enforcement</loc>
+    <loc>http://pre.render/conduct/reporting-online</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/conduct/reporting-online</loc>
+    <loc>http://pre.render/conduct/reporting-events</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/conduct/reporting-events</loc>
+    <loc>http://pre.render/conduct/faq</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/conduct/faq</loc>
+    <loc>http://pre.render/papers</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/papers</loc>
+    <loc>http://pre.render/trademarks</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/trademarks</loc>
+    <loc>http://pre.render/projectlicense</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/projectlicense</loc>
+    <loc>http://pre.render/linux-proposal</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/linux-proposal</loc>
+    <loc>http://pre.render/archive/governance</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/archive/governance</loc>
+    <loc>http://pre.render/bootstrapping-subproject-councils</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/bootstrapping-subproject-councils</loc>
-  </url>
-  <url>
-    <loc>http://localhost:3000/bootstrapping-executive-council</loc>
+    <loc>http://pre.render/bootstrapping-executive-council</loc>
   </url>
 </urlset>
