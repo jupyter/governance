@@ -19,12 +19,6 @@ project:
     - file: overview.md
       title: Governance Overview
 
-    # Quick access to who/what
-    - file: people.md
-      title: Leadership Directory
-    - file: list_of_subprojects.md
-      title: Software Subprojects
-
     - file: executive_council.md
     - file: software_steering_council.md
     - file: jupyter_foundation.md
@@ -43,6 +37,12 @@ project:
         - file: charters/DocumentationCharter.md
           title: Documentation
     - file: distinguished_contributors.md
+
+   # Quick access to who/what
+    - file: people.md
+      title: Leadership Directory
+    - file: list_of_subprojects.md
+      title: Software Subprojects
 
     # Policies and community standards
     - title: Policies & Guidelines
