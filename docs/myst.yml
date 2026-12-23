@@ -25,6 +25,7 @@ project:
     - file: software_subprojects.md
       title: Software Subprojects
       children:
+        - file: list_of_subprojects.md
         - file: newsubprojects.md
           title: Creating New Subprojects
     - file: standing_committees_and_working_groups.md
@@ -41,8 +42,6 @@ project:
    # Quick access to who/what
     - file: people.md
       title: Leadership Directory
-    - file: list_of_subprojects.md
-      title: Software Subprojects
 
     # Policies and community standards
     - title: Policies & Guidelines
