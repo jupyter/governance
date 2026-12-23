@@ -25,31 +25,24 @@ project:
     - file: list_of_subprojects.md
       title: Software Subprojects
 
-    # Understanding the system
-    - title: How Governance Works
+    - file: executive_council.md
+    - file: software_steering_council.md
+    - file: jupyter_foundation.md
+    - file: software_subprojects.md
+      title: Software Subprojects
       children:
-
-    # Detailed information about each body
-    - title: Governance Bodies
+        - file: newsubprojects.md
+          title: Creating New Subprojects
+    - file: standing_committees_and_working_groups.md
+      title: Committees & Working Groups
       children:
-        - file: executive_council.md
-        - file: software_steering_council.md
-        - file: jupyter_foundation.md
-        - file: software_subprojects.md
-          title: Software Subprojects
-          children:
-            - file: newsubprojects.md
-              title: Creating New Subprojects
-        - file: standing_committees_and_working_groups.md
-          title: Committees & Working Groups
-          children:
-            - file: charters/CommunityBuildingCharter.md
-              title: Community Building
-            - file: charters/MediaStrategyCharter.md
-              title: Media Strategy
-            - file: charters/DocumentationCharter.md
-              title: Documentation
-        - file: distinguished_contributors.md
+        - file: charters/CommunityBuildingCharter.md
+          title: Community Building
+        - file: charters/MediaStrategyCharter.md
+          title: Media Strategy
+        - file: charters/DocumentationCharter.md
+          title: Documentation
+    - file: distinguished_contributors.md
 
     # Policies and community standards
     - title: Policies & Guidelines
