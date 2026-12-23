@@ -54,10 +54,9 @@ The following Subproject Councils:
 * JupyterHub Council
 
 The following Standing Committees and Working Groups:
-* DEI Standing Committee
-* Jupyter Community Building Working Group
-* Jupyter Docs Working Group
 * Accessibility Standing Committee
+* Jupyter Community Building Standing Committee
+* Jupyter Docs Working Group
 * Jupyter Media Strategy Working Group
 * Jupyter Trademarks
 
