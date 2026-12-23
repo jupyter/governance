@@ -18,24 +18,18 @@ project:
   toc:
     - file: intro.md
       title: Introduction
+    - file: overview.md
+      title: Governance Overview
 
     # Quick access to who/what
-    - title: Directory
-      children:
-        - file: people.md
-          title: Leadership Directory
-        - file: list_of_subprojects.md
-          title: Software Subprojects
-        - file: list_of_standing_committees_and_working_groups.md
-          title: Committees & Working Groups
+    - file: people.md
+      title: Leadership Directory
+    - file: list_of_subprojects.md
+      title: Software Subprojects
 
     # Understanding the system
     - title: How Governance Works
       children:
-        - file: overview.md
-          title: Governance Overview
-        - file: decision_making.md
-          title: Decision Making
 
     # Detailed information about each body
     - title: Governance Bodies
@@ -62,6 +56,8 @@ project:
     # Policies and community standards
     - title: Policies & Guidelines
       children:
+        - file: decision_making.md
+          title: Decision Making
         - file: conduct/code_of_conduct.md
           title: Code of Conduct
           children:

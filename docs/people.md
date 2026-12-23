@@ -19,22 +19,32 @@ Alphabetical by first name, names are followed by GitHub usernames and current e
 ```{team-members} jupyter_foundation
 ```
 
-### [Trademark Subcommittee](trademarks.md)
-
-```{team-members} trademark_subcommittee
-```
+## Standing Committees
 
 ### [Jupyter Community Building Standing Committee](charters/CommunityBuildingCharter.md)
+
+[Charter](charters/CommunityBuildingCharter.md) Summary: Grow, build, and connect the global Jupyter community of users and contributors.
 
 ```{team-members} community_building_standing_committee
 ```
 
+## Working Groups
+
 ### [Jupyter Media Strategy Working Group](charters/MediaStrategyCharter.md)
+
+[Charter](charters/MediaStrategyCharter.md) Summary: Ensure that communications in Jupyter official channels are strategic and benefit Project Jupyter.
 
 ```{team-members} media_strategy_working_group
 ```
 
-### [Union of Councils](executive_council.md#union-of-councils)
+### [Trademark and Branding](trademarks.md)
+
+Charter Summary: License, protect, and promote the trademarks and visual and textual branding of Jupyter.
+
+```{team-members} trademark_subcommittee
+```
+
+## [Union of Councils](executive_council.md#union-of-councils)
 
 The Union of Councils (UoC) is the voting body that elects members of the Executive Council. The UoC membership is the union of the membership of the EC, SSC, and all Subproject Councils, Standing Committees, and Working Groups. These are:
 
