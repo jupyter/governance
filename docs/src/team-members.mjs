@@ -1,5 +1,5 @@
 /**
- * MyST directive plugin for rendering Jupyter team member lists
+ * MyST directive plugin for rendering Jupyter teams and team member lists
  */
 import fs from 'fs';
 import path from 'path';
@@ -28,10 +28,9 @@ const teamMembersDirective = {
     // Load data files
     const contributors = loadYaml(path.join(process.cwd(), '_data/contributors.yml'));
     const organizations = loadYaml(path.join(process.cwd(), '_data/organizations.yml'));
-    const teams = loadYaml(path.join(process.cwd(), '_data/jupyter-teams.yml'));
 
     // Filter authors for this team
-    const teamMembers = getTeamMembers(contributors.authors, teamId, teams);
+    const teamMembers = getTeamMembers(contributors.authors, teamId);
 
     // Generate markdown table
     const markdown = generateMarkdownTable(teamMembers, organizations.affiliations, teamId);
@@ -46,14 +45,59 @@ const teamMembersDirective = {
 };
 
 /**
+ * Team list directive: an alphabetical, bulleted list of all teams of a given type
+ */
+const teamListDirective = {
+  name: 'team-list',
+  arg: {
+    type: String,
+    required: true,
+  },
+  options: {
+    'show-descriptions': {
+      type: Boolean,
+      doc: 'Show the description of each team after its name',
+    },
+  },
+  run(data, vfile, ctx) {
+    const teamType = data.arg;
+    const { teams } = loadYaml(path.join(process.cwd(), '_data/jupyter-teams.yml'));
+    const matching = teams
+      .filter(team => team.type === teamType)
+      .sort((a, b) => a.name.localeCompare(b.name));
+
+    if (matching.length === 0) {
+      const message = vfile.message(
+        `team-list: no teams with type "${teamType}" in _data/jupyter-teams.yml`,
+        data.node,
+      );
+      message.fatal = true;
+      return [];
+    }
+
+    const markdown = generateTeamList(matching, data.options?.['show-descriptions']);
+    return ctx.parseMyst(markdown).children;
+  },
+};
+
+/**
+ * Generate a markdown list of teams
+ */
+function generateTeamList(teams, showDescriptions) {
+  return teams
+    .map(team => {
+      const url = team.homepage ?? team.team_compass;
+      const name = url ? `[${team.name}](${url})` : team.name;
+      const description = showDescriptions && team.description ? `: ${team.description}` : '';
+      return `- ${name}${description}`;
+    })
+    .join('\n');
+}
+
+/**
  * Get team members for a given team ID
  */
-function getTeamMembers(authors, teamId, allTeams) {
-  // Special case: union of councils
-  if (teamId === 'union_of_councils') {
-    return getUnionOfCouncilsMembers(authors, allTeams);
-  }
-
+function getTeamMembers(authors, teamId) {
   const members = [];
 
   for (const author of authors) {
@@ -71,48 +115,6 @@ function getTeamMembers(authors, teamId, allTeams) {
   }
 
   // Sort alphabetically by first name
-  members.sort((a, b) => {
-    const firstNameA = a.name.split(' ')[0];
-    const firstNameB = b.name.split(' ')[0];
-    return firstNameA.localeCompare(firstNameB);
-  });
-
-  return members;
-}
-
-/**
- * Get Union of Councils members (SSC + all active committees/working groups)
- */
-function getUnionOfCouncilsMembers(authors, allTeams) {
-  // Find all team IDs that are NOT former teams or foundation teams
-  const activeTeamIds = allTeams.teams
-    .filter(team => !team.id.startsWith('former_'))
-    .filter(team => team.id !== 'union_of_councils')
-    .filter(team => team.id !== 'jupyter_foundation')
-    .map(team => team.id);
-
-  // Collect unique author IDs
-  const uniqueAuthorIds = new Set();
-  const authorMap = new Map();
-
-  for (const author of authors) {
-    if (!author.teams) continue;
-
-    for (const team of author.teams) {
-      if (activeTeamIds.includes(team.team)) {
-        uniqueAuthorIds.add(author.id);
-        authorMap.set(author.id, author);
-        break;
-      }
-    }
-  }
-
-  // Convert to array and sort
-  const members = Array.from(uniqueAuthorIds).map(id => ({
-    ...authorMap.get(id),
-    teamData: {}, // No specific team data for union
-  }));
-
   members.sort((a, b) => {
     const firstNameA = a.name.split(' ')[0];
     const firstNameB = b.name.split(' ')[0];
@@ -234,7 +236,7 @@ function detectColumns(members) {
  */
 const plugin = {
   name: 'jupyter-team-members',
-  directives: [teamMembersDirective],
+  directives: [teamMembersDirective, teamListDirective],
 };
 
 export default plugin;

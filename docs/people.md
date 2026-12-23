@@ -49,27 +49,22 @@ Charter Summary: License, protect, and promote the trademarks and visual and tex
 The Union of Councils (UoC) is the voting body that elects members of the Executive Council. The UoC membership is the union of the membership of the EC, SSC, and all Subproject Councils, Standing Committees, and Working Groups. These are:
 
 The following Project councils:
-* Executive Council
-* Software Steering Council
+
+```{team-list} project_council
+```
 
 The following Subproject Councils:
-* Jupyter Book Council
-* Jupyter Foundations Council
-* Jupyter Frontends Council
-* Jupyter Kernels Council
-* Jupyter Security Council
-* Jupyter Server Council
-* Jupyter Voila Council
-* Jupyter Widgets Council
-* JupyterHub Council
+
+```{team-list} subproject_council
+```
 
 The following Standing Committees and Working Groups:
-* DEI Standing Committee
-* Jupyter Community Building Working Group
-* Jupyter Docs Working Group
-* Accessibility Standing Committee
-* Jupyter Media Strategy Working Group
-* Jupyter Trademarks
+
+```{team-list} standing_committee
+```
+
+```{team-list} working_group
+```
 
 ## Former Project Jupyter Leadership
 

@@ -7,28 +7,9 @@ Jupyter software development is carried out in [Software Subprojects](./software
 
 The following Jupyter Subprojects have their own formal Subproject Council that elects and maintains an SSC representative:
 
-- [Jupyter Frontends](https://github.com/jupyterlab/frontends-team-compass)
-  - [JupyterLab](https://github.com/jupyterlab/jupyterlab)
-  - [Jupyter Notebook](https://github.com/jupyter/notebook)
-  - [JupyterLite](https://github.com/jupyterlite/jupyterlite)
-- [JupyterHub and Binder](https://github.com/jupyterhub/team-compass)
-  - [JupyterHub](https://github.com/jupyterhub/jupyterhub)
-  - [Binder](https://github.com/jupyterhub/binder)
-  - [BinderHub](https://github.com/jupyterhub/binderhub)
-  - [JupyterHealth](https://github.com/jupyterhealth)
-- [Voilà](https://voila-dashboards.github.io/)
-- [Jupyter Server](https://github.com/jupyter-server/team-compass)
-  - [Jupyter Server](https://github.com/jupyter-server/jupyter_server)
-  - [Enterprise Gateway](https://github.com/jupyter/enterprise_gateway)
-  - [Kernel Gateway](https://github.com/jupyter/kernel_gateway)
-- [Jupyter Widgets](https://github.com/jupyter-widgets/team-compass)
-- [Jupyter Kernels](https://github.com/jupyter/kernels-team-compass)
-  - [jupyter-xeus](https://github.com/jupyter-xeus/)
-  - [IPykernel](https://github.com/ipython/ipykernel)
-  - [IPython](https://github.com/ipython/ipython)
-- [Jupyter Foundations and Standards](https://github.com/jupyter/foundations-and-standards-team-compass)
-- [Jupyter Security](https://github.com/jupyter/security)
-- [Jupyter Book](https://github.com/jupyter-book/team-compass)
+```{team-list} subproject_council
+:show-descriptions:
+```
 
 ## Official Subprojects without SSC representation
 
