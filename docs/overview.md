@@ -26,8 +26,6 @@ Jupyter’s governance model is anchored on three bodies that complement each ot
    ```{team-members} jupyter_foundation
    ```
 
-Additionally, the Executive Council (EC) receives input from a Community Advisory Panel. This panel advises the EC with perspectives and connections that may reach beyond the active Jupyter community.
-
 ## Other major components of the organization
 
 In addition to these three bodies, the following are other major parts of the Project related to governance.
