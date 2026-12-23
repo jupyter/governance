@@ -108,7 +108,7 @@ The following Standing Committees and Working Groups:
 ```{team-members} former_trademark_subcommittee
 ```
 
-### Benevolent Dictator for Life (retired December 2022)
+### Former Benevolent Dictator for Life
 
 Prior to December 2022, Jupyter was led by a Benevolent Dictator for Life (BDFL)
 and a Steering Council.
@@ -116,12 +116,16 @@ and a Steering Council.
 Fernando Pérez ([`@fperez`](https://github.com/fperez)) was the Benevolent Dictator for Life (BDFL). He
 voluntarily relinquished his role after Jupyter transitioned to a new governance model in December 2022.
 
-### Steering Council (dissolved December 2022)
+### Former Steering Council
+
+The Steering Council was dissolved in December 2022 and replaced with a new governance model.
 
 ```{team-members} former_steering_council
 ```
 
-### NumFOCUS Subcommittee (dissolved December 2022)
+### Former NumFOCUS Subcommittee
+
+The NumFOCUS Subcommittee was dissolved in December 2022 and replaced with a new governance model.
 
 ```{team-members} former_numfocus_subcommittee
 ```
