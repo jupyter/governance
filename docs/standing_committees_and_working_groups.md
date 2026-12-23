@@ -6,7 +6,7 @@ In addition to the software work on Jupyter that is coordinated through the [Sof
 
 The primary difference between Standing Committees and Working Groups is that Standing Committees are intended to be permanent; they are only created and dissolved by a joint vote of the EC and SSC. In contrast, Working Groups can be created and dissolved by the EC acting alone.
 
-A list of Standing Committees and Working Groups can be [found here](list_of_standing_committees_and_working_groups.md).
+A list of Standing Committees and Working Groups can be [found here](people.md).
 
 ## Common Points
 

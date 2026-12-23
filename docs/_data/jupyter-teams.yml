@@ -4,28 +4,97 @@ teams:
     name: Executive Council
     homepage: executive_council.md
     team_compass: https://ec.jupyter.org
+    type: project_council
 
   - id: software_steering_council
     name: Software Steering Council
     homepage: software_steering_council.md
     team_compass: https://github.com/jupyter/software-steering-council-team-compass/
+    type: project_council
 
   - id: jupyter_foundation
     name: Jupyter Foundation
     homepage: jupyter_foundation.md
     team_compass: https://jupyter-governance.github.io/jupyter-foundation-governing-board
 
+  - id: jupyter_book_council
+    name: Jupyter Book Council
+    description: Jupyter Book and the MyST Document Engine (mystmd)
+    team_compass: https://github.com/jupyter-book/team-compass
+    type: subproject_council
+
+  - id: jupyter_foundations_council
+    name: Jupyter Foundations Council
+    description: Notebook format (nbformat), messaging protocol (jupyter_client), nbconvert, nbclient, traitlets, and Jupyter Core
+    team_compass: https://github.com/jupyter/foundations-and-standards-team-compass
+    type: subproject_council
+
+  - id: jupyter_frontends_council
+    name: Jupyter Frontends Council
+    description: JupyterLab, Jupyter Notebook, and JupyterLite
+    team_compass: https://github.com/jupyterlab/frontends-team-compass
+    type: subproject_council
+
+  - id: jupyter_kernels_council
+    name: Jupyter Kernels Council
+    description: IPython, IPykernel, and the Xeus kernels (jupyter-xeus)
+    team_compass: https://github.com/jupyter/kernels-team-compass
+    type: subproject_council
+
+  - id: jupyter_security_council
+    name: Jupyter Security Council
+    description: Vulnerability handling and security practices across Jupyter
+    homepage: https://github.com/jupyter/security
+    type: subproject_council
+
+  - id: jupyter_server_council
+    name: Jupyter Server Council
+    description: Jupyter Server, Enterprise Gateway, and Kernel Gateway
+    team_compass: https://github.com/jupyter-server/team-compass
+    type: subproject_council
+
+  - id: jupyter_voila_council
+    name: Jupyter Voila Council
+    description: Voilà, which turns notebooks into standalone web applications
+    homepage: https://voila-dashboards.github.io/
+    type: subproject_council
+
+  - id: jupyter_widgets_council
+    name: Jupyter Widgets Council
+    description: Interactive widgets for notebooks (ipywidgets)
+    team_compass: https://github.com/jupyter-widgets/team-compass
+    type: subproject_council
+
+  - id: jupyterhub_council
+    name: JupyterHub Council
+    description: JupyterHub, Binder, BinderHub, and JupyterHealth
+    team_compass: https://github.com/jupyterhub/team-compass
+    type: subproject_council
+
+
   - id: trademark_subcommittee
     name: Trademark Subcommittee
     homepage: trademarks.md
+    type: working_group
 
   - id: community_building_standing_committee
     name: Community Building Standing Committee
     homepage: charters/CommunityBuildingCharter.md
+    type: standing_committee
+
+  - id: accessibility_standing_committee
+    name: Accessibility Standing Committee
+    type: standing_committee
 
   - id: media_strategy_working_group
     name: Media Strategy Working Group
     homepage: charters/MediaStrategyCharter.md
+    type: working_group
+
+  - id: documentation_working_group
+    name: Documentation Working Group
+    homepage: charters/DocumentationCharter.md
+    type: working_group
 
   - id: union_of_councils
     name: Union of Councils

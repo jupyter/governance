@@ -8,7 +8,10 @@ This directory contains the source data for Jupyter governance and leadership.
 - **organizations.yml** - Organization affiliations in MyST affiliations format
 - **jupyter-teams.yml** - Jupyter governance team definitions
 
-These files are used by the `{team-members}` MyST directive to render team membership lists.
+These files are used by two MyST directives, defined in `src/team-members.mjs`:
+
+- `{team-members} <team-id>` renders the membership table of one team.
+- `{team-list} <type>` renders a list of all teams in `jupyter-teams.yml` with that `type` in alphabetical order by `name`. Add the `:show-descriptions:` option to include each team's `description`.
 
 ## Generated Markdown Tables
 
@@ -34,7 +37,7 @@ To update team membership:
 
 ## Adding a new team
 
-1. Add team definition to `_data/jupyter-teams.yml`
+1. Add team definition to `_data/jupyter-teams.yml`. Set its `type` to include it in the matching `{team-list}` lists.
 2. Add team memberships to contributors in `_data/contributors.yml`
 3. Add `{team-members} <team-id>` directive to the appropriate page
 4. Rebuild docs

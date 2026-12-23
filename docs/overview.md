@@ -1,10 +1,7 @@
-# Jupyter Governance Overview
+# Project Jupyter Governance
 
-:::{note}
-Jupyter transitioned from a [Benevolent Dictator For Life (BDFL) + Steering Council](archive/governance.md) governance model to this current governance model in December 2022.
-
-This document provides a brief informational summary of the Project Jupyter governance model. In case of any substantive discrepancy with the official descriptions of each body, the underlying governance documents should be considered as the source of truth, and we will update this overview as needed.
-:::
+This documentation formalizes the governance process of
+Project Jupyter. This page provides a brief informational summary of the Project Jupyter governance model. In case of any substantive discrepancy with the official descriptions of each body, the underlying governance documents should be considered as the source of truth, and we will update this overview as needed.
 
 Jupyter’s governance model is anchored on three bodies that complement each other:
 
@@ -28,8 +25,6 @@ Jupyter’s governance model is anchored on three bodies that complement each ot
 
    ```{team-members} jupyter_foundation
    ```
-
-Additionally, the Executive Council (EC) receives input from a Community Advisory Panel. This panel advises the EC with perspectives and connections that may reach beyond the active Jupyter community.
 
 ## Other major components of the organization
 
@@ -60,4 +55,9 @@ The [Distinguished Contributors](distinguished_contributors.md) are a group of J
 ## Decision-making and voting procedures
 
 The EC, SSC, Standing Committees and Working Groups all use uniform voting procedures outlined in the [Decision-Making Guide](decision_making.md).
+
+## License of Governance Documents
+
+To the extent possible under law, Project Jupyter has waived all copyright and related or neighboring rights to the Project Jupyter Governance documents, in accordance with the Creative Commons [CC0 license](http://creativecommons.org/publicdomain/zero/1.0/). This work is published from the United States.  See the [LICENSE.md file](https://github.com/jupyter/governance/blob/master/LICENSE.md)
+in this repository for details.
 

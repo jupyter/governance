@@ -2,6 +2,11 @@
 
 The Jupyter Foundation is a directed fund of the Linux Foundation 501(c)(6) whose purpose is to raise, budget and spend funds in support of Project Jupyter and its mission. A draft of the Jupyter Foundation charter is linked [below](#jupyter-foundation-charter). A brief summary of relevant points from the charter is provided in this document.
 
+Current leaders in the Jupyter Foundation are:
+
+```{team-members} jupyter_foundation
+```
+
 (jupyter-foundation-charter)=
 ## Jupyter Foundation Charter
 
@@ -9,12 +14,7 @@ The [Jupyter Foundation charter](https://cdn.platform.linuxfoundation.org/agreem
 
 ## Jupyter Foundation Governing Board
 
-The Jupyter Foundation Governing Board controls the resources of the Jupyter Foundation and works to build a healthy collaboration between the Jupyter community, Jupyter leadership, and members of the Jupyter Foundation, including for-profit organizations. The current members of the Jupyter Foundation Governing Board are:
-
-```{team-members} jupyter_foundation
-```
-
-For a complete directory, see the [Leadership Directory](people.md).
+The Jupyter Foundation Governing Board controls the resources of the Jupyter Foundation and works to build a healthy collaboration between the Jupyter community, Jupyter leadership, and members of the Jupyter Foundation, including for-profit organizations.
 
 ## Location of the Board's team compass
 
