@@ -4,7 +4,7 @@ The purpose of this repository is to formalize the governance process for Projec
 
 ## License of Governance Documents
 
-See [the governance introduction](intro.md) for license information.
+See [the governance overview](overview.md) for license information.
 
 ## Infrastructure for this repository
 

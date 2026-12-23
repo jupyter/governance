@@ -16,8 +16,6 @@ project:
     - src/team-members.mjs
 
   toc:
-    - file: intro.md
-      title: Introduction
     - file: overview.md
       title: Governance Overview
 
