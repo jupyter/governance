@@ -1,5 +1,15 @@
 version: 1
 authors:
+  - id: unfilled_position
+    name: ""
+    teams:
+      - team: software_steering_council
+        subproject: Jupyter Frontends
+        term: "2027-"
+      - team: software_steering_council
+        subproject: Jupyter Widgets
+        term: "2027-"
+
   - id: 3coins
     name: Piyush Jain
     github: https://github.com/3coins
@@ -13,11 +23,12 @@ authors:
     name: Afshin Darian
     github: https://github.com/afshin
     teams:
-      - team: executive_council
+      - team: former_executive_council
         term: "2023-2026"
-      - team: jupyter_foundation
+      - team: former_jupyter_foundation
         role: Governing Board Member
         organization: Executive Council
+        term: "2024-2026"
       - team: former_steering_council
         term: "2018-2022"
 
@@ -85,10 +96,11 @@ authors:
     github: https://github.com/choldgraf
     teams:
       - team: executive_council
-        term: "2025-2026"
+        term: "2025-2028"
       - team: jupyter_foundation
         role: Governing Board Member
         organization: Executive Council
+        term: "2025-2028"
 
   - id: damianavila
     name: Damian Avila
@@ -123,6 +135,10 @@ authors:
     teams:
       - team: former_executive_council
         term: "2023-2024"
+      - team: former_jupyter_foundation
+        role: Governing Board Member
+        organization: Executive Council
+        term: "2024"
       - team: former_steering_council
         term: "Founding member, 2014-2022"
       - team: former_numfocus_subcommittee
@@ -161,6 +177,7 @@ authors:
       - team: jupyter_foundation
         role: Governing Board Member
         organization: Executive Council
+        term: "2026-2027"
 
   - id: jasongrout
     name: Jason Grout
@@ -205,8 +222,15 @@ authors:
     name: Jeremy Tuloup
     github: https://github.com/jtpio
     teams:
-      - team: software_steering_council
+      - team: executive_council
+        term: "2027-2028"
+      - team: jupyter_foundation
+        role: Governing Board Member
+        organization: Executive Council
+        term: "2027-2028"
+      - team: former_software_steering_council
         subproject: Jupyter Frontends
+        term: "2024-2026"
 
   - id: krassowski
     name: Michał Krassowski
@@ -234,6 +258,10 @@ authors:
     github: https://github.com/marthacryan
     teams:
       - team: executive_council
+        term: "2026-2027"
+      - team: jupyter_foundation
+        role: Governing Board Member
+        organization: Executive Council
         term: "2026-2027"
       - team: former_software_steering_council
         subproject: DEI Standing Committee
@@ -313,11 +341,12 @@ authors:
     name: Rick Wagner
     github: https://github.com/rpwagner
     teams:
-      - team: executive_council
+      - team: former_executive_council
         term: "2025-2026"
-      - team: jupyter_foundation
+      - team: former_jupyter_foundation
         role: Governing Board Member
         organization: Executive Council
+        term: "2025-2026"
 
   - id: Ruv7
     name: Ana Ruvalcaba
@@ -374,8 +403,15 @@ authors:
     name: Sylvain Corlay
     github: https://github.com/SylvainCorlay
     teams:
-      - team: software_steering_council
+      - team: executive_council
+        term: "2027-2028"
+      - team: jupyter_foundation
+        role: Governing Board Member
+        organization: Executive Council
+        term: "2027-2028"
+      - team: former_software_steering_council
         subproject: Jupyter Widgets
+        term: "2024-2026"
       - team: media_strategy_working_group
       - team: former_steering_council
         term: "2016-2022"
@@ -441,6 +477,7 @@ authors:
       - team: jupyter_foundation
         role: Governing Board Member
         organization: Executive Council
+        term: "2024-2027"
 
   - id: JasonWeill
     name: Jason Weill

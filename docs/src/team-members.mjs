@@ -70,10 +70,16 @@ function getTeamMembers(authors, teamId, allTeams) {
     }
   }
 
-  // Sort alphabetically by first name
+  // Sort by first name
   members.sort((a, b) => {
     const firstNameA = a.name.split(' ')[0];
     const firstNameB = b.name.split(' ')[0];
+
+    // Sort empty names last
+    if (firstNameA === firstNameB) return 0;
+    if (firstNameA === '') return 1;   // A is empty: A goes last
+    if (firstNameB === '') return -1;  // B is empty: B goes last
+
     return firstNameA.localeCompare(firstNameB);
   });
 
