@@ -1,5 +1,15 @@
 version: 1
 authors:
+  - id: unfilled_position
+    name: "[unfilled position]"
+    teams:
+      - team: software_steering_council
+        subproject: Jupyter Frontends
+        term: "2027-"
+      - team: software_steering_council
+        subproject: Jupyter Widgets
+        term: "2027-"
+
   - id: 3coins
     name: Piyush Jain
     github: https://github.com/3coins
@@ -218,8 +228,9 @@ authors:
         role: Governing Board Member
         organization: Executive Council
         term: "2027-2028"
-      - team: software_steering_council
+      - team: former_software_steering_council
         subproject: Jupyter Frontends
+        term: "2024-2026"
 
   - id: krassowski
     name: Michał Krassowski
@@ -398,8 +409,9 @@ authors:
         role: Governing Board Member
         organization: Executive Council
         term: "2027-2028"
-      - team: software_steering_council
+      - team: former_software_steering_council
         subproject: Jupyter Widgets
+        term: "2024-2026"
       - team: media_strategy_working_group
       - team: former_steering_council
         term: "2016-2022"
