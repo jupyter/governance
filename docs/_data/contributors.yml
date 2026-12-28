@@ -1,7 +1,7 @@
 version: 1
 authors:
   - id: unfilled_position
-    name: "[unfilled position]"
+    name: ""
     teams:
       - team: software_steering_council
         subproject: Jupyter Frontends
